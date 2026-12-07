@@ -1,0 +1,88 @@
+{
+  "app": {
+    "name": "FutFemLocalCup",
+    "tagline": "Plataforma Local de Fútbol Femenino",
+    "league": "Liga Femenina de Fútbol"
+  },
+  "nav": {
+    "matchHub": "Partidos",
+    "stadiums": "Canchas",
+    "profiles": "Perfiles",
+    "signOut": "Cerrar sesión"
+  },
+  "auth": {
+    "signInTab": "Ingresar",
+    "registerTab": "Registrarse",
+    "username": "Usuario de Jugadora",
+    "fullName": "Nombre Completo",
+    "position": "Posición en Cancha",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "connecting": "Conectando...",
+    "joinButton": "Unirse a FutFemLocalCup",
+    "enterButton": "Entrar al Torneo",
+    "positions": {
+      "Goalkeeper": "Portera",
+      "Defender": "Defensa",
+      "Midfielder": "Mediocampista",
+      "Forward": "Delantera"
+    }
+  },
+  "dashboard": {
+    "eligibleTitle": "Habilitada para Jugar (Time <= 0)",
+    "cooldownTitle": "Tiempo de Espera Activo (Time > 0)",
+    "welcomeBack": "Bienvenida de nuevo, {{name}} ({{position}}).",
+    "timerUpdated": "Tiempo de jugadora actualizado a {{time}} min.",
+    "blockedAction": "Acción bloqueada: El tiempo de la jugadora debe ser <= 0.",
+    "createTeamTitle": "Crear Equipo",
+    "createTeamSubtitle": "Arma tu plantilla femenina local",
+    "clubNamePlaceholder": "Nombre del Club (ej. Leonas FC)",
+    "clubMottoPlaceholder": "Lema / Eslogan del Club",
+    "createSquadBtn": "Crear Equipo",
+    "squadCreated": "¡Equipo de fútbol creado!",
+    "joinedSquad": "¡Te uniste al equipo con éxito!",
+    "registeredTeams": "Equipos Registrados ({{count}})",
+    "readyForKickoff": "Listas para el pitazo inicial",
+    "playersCount_one": "{{count}} Jugadora",
+    "playersCount_other": "{{count}} Jugadoras",
+    "validRoster": "Válido > 1",
+    "needsPlayers": "Requiere > 1",
+    "joinTeamBtn": "Unirse",
+    "noTeams": "Aún no hay equipos registrados.",
+    "scheduleGameTitle": "Programar Partido",
+    "scheduleGameSubtitle": "Asigna un encuentro a una cancha disponible",
+    "matchTitlePlaceholder": "Título del Partido (ej. Semifinal Copa)",
+    "selectHostTeam": "Seleccionar Equipo Local (Jugadoras > 1)",
+    "selectStadium": "Seleccionar Cancha / Estadio (Máx. 1 Partido)",
+    "createMatchBtn": "Crear Partido",
+    "matchScheduled": "¡Partido programado en la cancha!",
+    "joinedMatch": "¡Te uniste al partido!",
+    "cupFixtures": "Encuentros de la Copa ({{count}})",
+    "pitchId": "ID de Cancha: {{id}}",
+    "timesSlot": "Tiempos: {{current}} / 2",
+    "matchFull": "Completo (2/2)",
+    "joinMatchBtn": "Unirse al Partido",
+    "noMatches": "Aún no hay partidos programados."
+  },
+  "places": {
+    "registerTitle": "Registrar Cancha de Fútbol (Place)",
+    "registerSubtitle": "Cada sede permite máximo 1 partido activo a la vez",
+    "stadiumPlaceholder": "Nombre de la Cancha / Estadio",
+    "locationPlaceholder": "Barrio / Sector",
+    "addPitchBtn": "Agregar Cancha",
+    "capacityRule": "Regla de Capacidad",
+    "inUse": "1/1 Partido (Ocupada)",
+    "free": "0/1 Partido (Disponible)"
+  },
+  "profile": {
+    "playerTitle": "Perfil de Jugadora",
+    "playerSubtitle": "Ficha Oficial FutFemLocalCup",
+    "athleteName": "Nombre de la Jugadora",
+    "position": "Posición",
+    "cooldownTime": "Tiempo de Espera",
+    "teamProfiles": "Perfiles de Equipos",
+    "squadRoster": "Plantilla: {{count}} jugadoras",
+    "gameProfiles": "Perfiles de Partidos",
+    "slotsFilled": "Cupos del Partido: {{current}} / 2"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "app": {
+    "name": "FutFemLocalCup",
+    "tagline": "Women's Local Football Cup Platform",
+    "league": "Women's Football League"
+  },
+  "nav": {
+    "matchHub": "Match Hub",
+    "stadiums": "Stadiums",
+    "profiles": "Profiles",
+    "signOut": "Sign out"
+  },
+  "auth": {
+    "signInTab": "Sign In",
+    "registerTab": "Register",
+    "username": "Player Username",
+    "fullName": "Full Name",
+    "position": "Pitch Position",
+    "email": "Email Address",
+    "password": "Password",
+    "connecting": "Connecting...",
+    "joinButton": "Join FutFemLocalCup",
+    "enterButton": "Enter Match Hub",
+    "positions": {
+      "Goalkeeper": "Goalkeeper",
+      "Defender": "Defender",
+      "Midfielder": "Midfielder",
+      "Forward": "Forward"
+    }
+  },
+  "dashboard": {
+    "eligibleTitle": "Eligible to Play (Time <= 0)",
+    "cooldownTitle": "Cooldown Active (Time > 0)",
+    "welcomeBack": "Welcome back, {{name}} ({{position}}).",
+    "timerUpdated": "Player timer updated to {{time}} min.",
+    "blockedAction": "Action blocked: Player Time must be <= 0.",
+    "createTeamTitle": "Create Team",
+    "createTeamSubtitle": "Build your local women's squad",
+    "clubNamePlaceholder": "Club Name (e.g., Lionesses FC)",
+    "clubMottoPlaceholder": "Club Motto / Slogan",
+    "createSquadBtn": "Create Squad",
+    "squadCreated": "Football squad created!",
+    "joinedSquad": "Joined squad successfully!",
+    "registeredTeams": "Registered Teams ({{count}})",
+    "readyForKickoff": "Ready for kickoff",
+    "playersCount_one": "{{count}} Player",
+    "playersCount_other": "{{count}} Players",
+    "validRoster": "Valid > 1",
+    "needsPlayers": "Needs > 1",
+    "joinTeamBtn": "Join Team",
+    "noTeams": "No teams registered yet.",
+    "scheduleGameTitle": "Schedule Game",
+    "scheduleGameSubtitle": "Assign a match to an available pitch",
+    "matchTitlePlaceholder": "Match Title (e.g., Semifinal Cup Clash)",
+    "selectHostTeam": "Select Host Team (Player > 1)",
+    "selectStadium": "Select Stadium / Pitch (1 Game max)",
+    "createMatchBtn": "Create Match",
+    "matchScheduled": "Match scheduled on the pitch!",
+    "joinedMatch": "Joined match roster!",
+    "cupFixtures": "Cup Fixtures ({{count}})",
+    "pitchId": "Pitch ID: {{id}}",
+    "timesSlot": "Times: {{current}} / 2",
+    "matchFull": "Match Full (2/2)",
+    "joinMatchBtn": "Join Match",
+    "noMatches": "No matches scheduled yet."
+  },
+  "places": {
+    "registerTitle": "Register Football Pitch (Place)",
+    "registerSubtitle": "Each venue supports 1 active Game at a time",
+    "stadiumPlaceholder": "Stadium / Pitch Name",
+    "locationPlaceholder": "Neighborhood / Sector",
+    "addPitchBtn": "Add Pitch",
+    "capacityRule": "Capacity Rule",
+    "inUse": "1/1 Game (In Use)",
+    "free": "0/1 Game (Free)"
+  },
+  "profile": {
+    "playerTitle": "Player Profile",
+    "playerSubtitle": "FutFemLocalCup Athlete Card",
+    "athleteName": "Athlete Name",
+    "position": "Position",
+    "cooldownTime": "Cooldown Time",
+    "teamProfiles": "Team Profiles",
+    "squadRoster": "Squad Roster: {{count}} players",
+    "gameProfiles": "Game Profiles",
+    "slotsFilled": "Match Slots Filled: {{current}} / 2"
+  }
+}
