@@ -1,6 +1,6 @@
 🏆 SportMatch App — Gestión de Jugadores, Equipos y Partidos
 
-Aplicación Full-Stack diseñada a partir del diagrama de arquitectura y flujo de negocio proporcionado. Permite a los usuarios registrarse, gestionar su perfil deportivo, crear o unirse a equipos, y organizar partidos en escenarios deportivos respetando restricciones de capacidad y tiempo.
+Aplicación Full-Stack diseñada a partir del diseño y diagrama de arquitectura teniendo en cuenta el flujo de negocio proporcionado. Permite a los usuarios registrarse, gestionar su perfil deportivo, crear o unirse a equipos, y organizar partidos en escenarios deportivos respetando restricciones de capacidad y tiempo.
 
 📋 ¿De qué se trata la aplicación?
 
